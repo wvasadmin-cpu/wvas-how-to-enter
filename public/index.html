@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exhibition Guidelines &amp; Conditions of Entry — Welland Valley Art Society</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --green-dark:  #2c4a3e;
+      --green-mid:   #3d6b5a;
+      --gold:        #c8a96e;
+      --cream:       #f7f3ee;
+      --cream-dark:  #ede8e0;
+      --text:        #2a2218;
+      --text-mid:    #5a4a3a;
+      --text-light:  #8a7a6a;
+      --rule:        #d8d0c4;
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--cream); font-family: 'Source Sans 3', sans-serif; color: var(--text); font-size: 16px; line-height: 1.7; }
+
+    /* HEADER */
+    #site-header { background: var(--green-dark); border-bottom: 3px solid var(--gold); padding: 20px 32px 20px; }
+    #site-header .inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; gap: 20px; }
+    #site-header .logo-img { flex-shrink: 0; width: 72px; height: 72px; object-fit: contain; background: #fff; padding: 4px; }
+    #site-header .header-text {}
+    #site-header .eyebrow { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+    #site-header h1 { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 400; color: #f7f3ee; line-height: 1.3; }
+    #site-header .note { font-size: 12px; color: #a8c4b8; margin-top: 6px; font-style: italic; letter-spacing: 0.03em; }
+
+    /* DATES BAR */
+    #dates-bar { background: var(--green-mid); border-bottom: 1px solid rgba(255,255,255,0.1); }
+    #dates-bar .inner { max-width: 860px; margin: 0 auto; display: flex; flex-wrap: wrap; }
+    .date-item { padding: 8px 12px; border-right: 1px solid rgba(255,255,255,0.12); flex: 1 1 auto; min-width: 0; }
+    .date-item:last-child { border-right: none; }
+    .date-label { font-size: 9px; letter-spacing: 0.10em; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 1px; white-space: nowrap; }
+    .date-value { font-size: 12px; color: #f0ece6; font-weight: 600; white-space: nowrap; }
+
+    /* LAYOUT */
+    #page { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; display: grid; grid-template-columns: 220px 1fr; gap: 0 48px; align-items: start; }
+
+    /* SIDEBAR */
+    #sidebar { position: sticky; top: 24px; padding-top: 36px; }
+    .nav-group { margin-bottom: 28px; }
+    .nav-group-title { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-light); margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+    .nav-group a { display: block; font-size: 13px; color: var(--text-mid); text-decoration: none; padding: 4px 0 4px 10px; border-left: 2px solid transparent; transition: all 0.15s; line-height: 1.4; }
+    .nav-group a:hover { color: var(--green-dark); border-left-color: var(--gold); }
+
+    /* CONTENT */
+    #content { padding-top: 36px; }
+    .intro-block { background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--gold); padding: 24px 28px; margin-bottom: 36px; }
+    .intro-block h2 { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--green-dark); margin-bottom: 4px; }
+    .intro-block .venue { font-size: 14px; color: var(--text-mid); margin-bottom: 16px; font-style: italic; }
+    .intro-block .please-note { font-size: 13px; color: var(--text-mid); background: var(--cream); border-left: 3px solid var(--gold); padding: 10px 14px; margin-top: 12px; line-height: 1.6; }
+    .intro-block .please-note strong { color: var(--text); }
+
+    .section { margin-bottom: 40px; padding-top: 8px; }
+    .section-header { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid var(--green-dark); padding-bottom: 6px; margin-bottom: 16px; }
+    .section-header h3 { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; color: var(--green-dark); letter-spacing: 0.02em; }
+    .back-top { font-size: 11px; color: var(--text-light); text-decoration: none; letter-spacing: 0.06em; text-transform: uppercase; transition: color 0.15s; }
+    .back-top:hover { color: var(--green-dark); }
+    .section p { margin-bottom: 12px; font-size: 15px; }
+    .section p:last-child { margin-bottom: 0; }
+    .section strong { color: var(--text); }
+
+    .highlight-box { background: var(--cream-dark); border-left: 3px solid var(--green-dark); padding: 14px 18px; margin: 14px 0; font-size: 14px; }
+    .highlight-box strong { color: var(--green-dark); }
+
+    .cta-btn { display: inline-block; background: var(--green-dark); color: #fff; text-decoration: none; padding: 11px 22px; font-family: 'Source Sans 3', sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 0.05em; margin: 14px 0; transition: background 0.2s; }
+    .cta-btn:hover { background: #1a3028; }
+    .cta-btn.gold { background: var(--gold); color: var(--green-dark); }
+    .cta-btn.gold:hover { background: #b8995e; }
+
+    a { color: var(--green-dark); }
+    a:hover { color: var(--green-mid); }
+
+    .section-group-label { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-light); margin: 36px 0 20px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+    .note-callout { background: #fff8ee; border: 1px solid #e8d8b0; border-left: 3px solid var(--gold); padding: 12px 16px; font-size: 14px; margin: 14px 0; color: var(--text-mid); }
+    .media-list { font-size: 14px; color: var(--text-mid); line-height: 1.8; margin-bottom: 12px; }
+
+    #site-footer { background: var(--green-dark); border-top: 3px solid var(--gold); padding: 20px 32px; text-align: center; font-size: 12px; color: #a8c4b8; letter-spacing: 0.04em; }
+    #site-footer a { color: var(--gold); text-decoration: none; }
+
+    @media (max-width: 680px) {
+      #page { grid-template-columns: 1fr; }
+      #sidebar { display: none; }
+      #site-header .inner { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .date-item { min-width: 50%; }
+      #site-header h1 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="inner">
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA3ADcAAD/4QCMRXhpZgAATU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAADcAAAAAQAAANwAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAAXegAwAEAAAAAQAAAQkAAAAA/+0AOFBob3Rvc2hvcCAzLjAAOEJJTQQEAAAAAAAAOEJJTQQlAAAAAAAQ1B2M2Y8AsgTpgAmY7PhCfv/AABEIAQkBdwMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2wBDAAICAgICAgMCAgMFAwMDBQYFBQUFBggGBgYGBggKCAgICAgICgoKCgoKCgoMDAwMDAwODg4ODg8PDw8PDw8PDw//2wBDAQICAgQEBAcEBAcQCwkLEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBD/3QAEABj/2gAMAwEAAhEDEQA/AP38ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD/9D9/KKKKAPE/wBoP4yad8APhTrnxX1axl1O00NY3kt4WCO4ldYxgtwOWr80fDH/AAWg+BuoXqQeKPCmt6RbSEATxeRdKmTg713owA68ZP8Asmvq3/gpQB/wxj8RfeC1z+FzGa/jzZmBwDwM4oA/uP8AhH8e/hR8c9EOu/C3xRa6/bx8SrCxFxCc4xLAwDp9WXB6jgivZoixQbuTz/P6mv4Svhv8SfHHwt8S2njDwDrNzo2q2LBklt3Kk4/hdQQGQ9CDxX9RP7Bf7eFl+1DoU/hPxZEun+O9Gj3zRxYMd3AMDz4xxg8gMv8Ae56UAfphRUcTbkDZzn8akoAKKKKACqU04gBllYJGoJZj0AHUkkgAD3qdyckA/r3/AMK/nI/4KYfty+LNW8Zal8AvhnqkumaHpX7nUri2fEl5N/FGXBBCL0IzzQB+oXxn/wCCjX7L/wAGJ7qx1DxO3iLVrdijafo6faXDDrmVtkIx3HmZHoa+Qpv+C2PwsjlZIPh/q0kYPys9zArEepAHH0r+cGZ5DIzM5Ynqc5z+NRZPrQB/R6f+C2nwyz/yTzVf/AqH/Ck/4fafDL/onmq/+BUP+FfzhdaKAP6Pf+H2nwy/6J5qv/gVD/hR/wAPtPhl/wBE81X/AMCof8K/nCooA/pg8Pf8FpPgZfziPxJ4R13SomYKJYfIugoPUspkiOPoT9K/QD4Q/tcfs/8Ax2KW/wANfGlpf3zLk2Mpa2vB6/uZgjNjuULD3NfxQZIrT0zUL/TLiK+0yeS1uYWDpLExR1ZTkEMDwR2IoA/vigfemc7vfgj9Kmr+d/8AYS/4KaeIbXU9P+FH7QOpSX9lcOkFjrUpHmQs3yrHct/EpPAc89jX9CVlPHcQJNDJ5scgDKwO4EHkEH0PagC9RRRQAUUVG+7saAHHPbrXN+JPE+g+EtNm1rxPqtvpOn2ylpbi5lSGFAOpZnIAr5V/bL/a68P/ALKPgOLXbqFdS13VS0Wm2O7aZJB1d/8AYXvjmv5WPj7+0x8YP2hvE0uvfEbXZ7mLcxgsY2ZLO2VuixRZ2jjvjJ7mgD+lH4l/8FTv2UPh3LJZWOuXXi67hcpImjWxlRcd/OleKJh7o5r5suf+C2HwrjndbXwBq8sOfkZ7iBSR6lQDj6bm+tfze7mznPNBJY5JyaAP6PP+H2nwy/6J5qv/AIFQ/wCFH/D7T4Zf9E81X/wKh/wr+cKigD+j3/h9p8Mv+iear/4FQ/4Uf8PtPhl/0TzVf/AqH/Cv5wqKAP6Pf+H2nwy/6J5qv/gVD/hSr/wW0+GXf4eap/4FQ/4V/ODS5IoA/pKsf+C1vwmnu447/wABaxBbscM8U8MrgeyZXJ/4EK+xvhB/wUS/Zb+Mctvp+meKxoOrXBwLLWE+xSA5wF8xmMJY9gJCa/jv3N6mpoXdTlTgg5460Af31WtzBcQrNDKJo5AGV1IZSD0wV4Iq0K/kf/ZB/wCCgXxS/Z31ix0HXr+fxB4FaRUmsbhi7QI3Be3ZidpXrtHBr+qf4eePfDnxM8H6Z448I3gvdK1WJZYXHoRyD6EdCKAO6oPSk7Vjazq9jomn3GqapcLa2lqjSSyyNtREUZLMx6ACgC9NI0YJDAcHA65P6V8S/HP/AIKC/s3/AACnm0bxD4hOt67AcNpukAXc6t3DvlY0PqGfI9DX5Bftvf8ABTTxf8QtU1T4a/BG9k0bwrA7wTajAxW4vgOG2uMFIj2xya/HG7uJrmd55WZnkYsSxJJJOcknkn3NAH9HEn/Ba74Xh5Fj+H+rbVbgtdQA7e3G3OfbJr9evhn43t/iR4A8PePbOB7WDX7KC8SFyGZFmQMASO/NfwioTuHNf28/sqAf8M2/DT/sAaf/AOiVoA+gB0ooooA//9H9/KKKKAPhP/gpR/yZj8RP+uNr/wClMdfx4t94/Wv7Dv8AgpR/yZj8RP8Arja/+lMdfx4t94/WgBMkcZr1X4MfFHxJ8GviRoPxJ8LytHe6NcrKQGIEsQ/1kbYxlXUkEHg15TS5PrQB/dT8H/idoPxg+GugfEbwxMr2OuWsdwuDko7D5kI7FWyD9K9RHTmvwI/4I4ftAyXVtrv7P3iC5Z2gB1HSt7fwE4mhUnsDhwB6k1++yY28UAOooooAglBO4LjcemT/AJ71/Dx+0jFcwfHjx3FdZEo1e7znOT+8PPNf3ESKDk554P5V/J3/AMFTfhYfh7+07qes29uIrDxPEl9EUjCx7iMOoI9COaAPzNopzYzwMU2gAooooAKKKKAClyR0NJRQBZiZiCwJyOc56V/T7/wSr/agufiv8MZvhX4qvDPr/hBVSF3bLz2Z+4ck5JXpX8vWSOM19U/sa/HC9+AXx58OeNROY9NknW11Bcna1tMdpJHT5Sc80Af2np0znOafWRouqWutaZa6tYSia1vI1likU5V0cZBHtitegApjnHSn0h6UAfzS/wDBZy28QJ8avCt3c+aNIfS9tvn/AFfmhvnwPXHWvxikOXJ9a/p5/wCCwPwobxf8DNN+IdlAJLnwldAytuwVt5/lOB9a/mHmxvwBjFAEVFFFABRRRQAUUUUAFFFFABS5OMUlFAEiscdTgV/Uj/wR91vVdV/ZovrXULl54bDVZI4FYkiNCoJVR2GfSv5bF9MZzX9TP/BILQdQ0j9ma6vLyIxxalqks0JP8ShQp/WgD9V7hyqgDv6HmvwT/wCCrP7YtxZu37OXgDUCjyKG1qeI4+U8rAGX16sK/W39qD406X8BPgz4h+ImozBJrKBltEPWS4cYjUDvzX8WfjDxTrHjPxPqfizXJmm1DVriS4mckkl5Dk8n0zigDn5idwI4Pftg+lQ5J60Ek9aSgB6feFf29fsqf8m2/DX/ALAFh/6JWv4hU+8K/t6/ZU/5Nt+Gv/YAsP8A0StAHv8ARRRQB//S/fyiiigD4T/4KUf8mY/ET/rja/8ApTHX8eLfeP1r+w7/AIKUf8mY/ET/AK42v/pTHX8eLfeP1oAbRRRQB7v+zZ8Vr34JfGfwp8SrRyI9KvUNwqkjdbyEJKDj/ZNf20+HtasvEWi2Gu6ZKJrTUII54nU5DJIoYH8jX8EyEbMY+v61/WH/AMEuPje3xW/ZxsPDupTmTVvB0n9nTbmy5iX5oW9cbfl/CgD9MqKZGSyAnqafQAhA696/HD/gsR8Iz4p+D+i/E6zj3XHhe5MUzdhbz+3f5q/ZCvHvjn8O7P4rfCjxT4DvEV/7WspY4ywztlCkxke4IoA/hokXa2Kjro/F2gX3hbxNqfh3UozFdadcSQSK3UMjEGucoAKKKKACiiigAooooAKt24B47+xwaqU4MwGAcUAf1q/8Ey/jsPi9+zrp2i6lc+brfhI/2fOCw3GJP9W4A7Y4r9I1zjrmv5S/+CVHxyb4ZftBR+DdVu/K0jxpH9lYM2FFynMRx6npX9WUf3BzmgCSkPSlooA8d+OfgGz+KHwm8U+Bb2MSDVbCeJAyhsSbSUIB7gjiv4g/E+h3nhnxBqPh7UI2iudOnkt5FcbWDRsV5HbpX96s2QRgce/QV/I7/wAFMfg6fhV+05rd3awrHp3ihV1K32jjMn+sGemd1AH53UU98A4HFMoAKKKKACiiigAooooAKKKKAJoQCwXpk1/ZL+wL4OuvA37KPgfS7/ia4tTd++J23D9K/kb+EnhC88e/Efw74QsApn1W+ggXf935nGc+2K/tk36R8KPherXZS0sPDGmKDziNVt4sHB7DINAH4Nf8FiPj2da8W6N8DdHug1npK/bL9V5zO/Ean6Cvw9kOW6Y9q9h+NnxC1D4u/FjxN4/v5DK+sX0jxgktiMNhFHfAAGK+rNM/YK8aP+yhrP7RGsxz2t7bOk9nYlMGSyzh5SDz7j2oA/O6ipZduRt6Dj3/ABqKgB6feFf29fsqf8m2/DX/ALAFh/6JWv4hU+8K/t6/ZU/5Nt+Gv/YAsP8A0StAHv8ARRRQB//T/fyiiigD4T/4KUf8mY/ET/rja/8ApTHX8eLfeP1r+w7/AIKUf8mY/ET/AK42v/pTHX8eLfeP1oAbRRRQAuTX6kf8EovjY/w1/aGXwdqV0YtK8Zwm3YM2EFzFlomx/ePKj61+W1dP4Q8Saj4O8SaX4q0mVoL3SbmK6hdTgh4nDDBoA/vSj+6KfXkPwO+Jen/Fr4VeGfiBpsgmi1ezikYqeFkK4dT9GyK9dBz+FAC1EwG7PpUtIQOvegD+Tf8A4Kk/Bf8A4Vj+0jf+INPtfI0nxYi3sTKuE81uJAPfPJr8znADHH6V/U7/AMFZ/guPiB8BIvHmnQebqXg+YSkquWNvLw4+gPNfyxNnPNADaKKKACiiigAooooAKKKKAOn8IeINQ8KeItO8T6U5ivNKuIrmJ1OCGjYMPzxiv7b/AIBfE2w+MHwh8L/EPTnDJq9nG8gU5CyhcOufZhX8N0bFQQpwTX9GH/BG340Ta34J8RfBvUpi02hTC8tAST+4m4YDsAp7UAfuPRTUyRzTqAGOitgsMkdK/Gn/AILEfB8+KPhHo3xT06Avc+Frjy7gr2t5+Mn6Gv2YPSvGvjv8PLT4rfCfxP4CvgCmrWU0aZGcSBSVP1yKAP4bpTls+1RV0HivQr3wv4j1Lw3qMZiudMuJbeRWGCDGxXkfhXP0AFFFFABRRRQAUUUUAFFFSxKGySMgdaAP0+/4JQfCpvHn7SMHiW6i32PhaB7pyy7k8w8ID755FfsZ/wAFRfi83wz/AGadR0ezkMeoeK3Gnptba2xhlzj0wK8q/wCCQfwiPhD4Ian8RL+AR3Piu5xG3963h4H/AI9XwZ/wV0+K7eOfjjpXwx0yXz4PDNuNyr/z8XB6cdwKAF/4JT/s6/Db4xeJvEHiv4iaM+qf8I+YWsxKf9FaQ84ZP4mXGa/o58VeEtG8VeDdR8FXdvH/AGbqFpJaNDgbNjoVAx0x7V/NunxVuv2M9G+DngDQpfK1G4uIvEPiII2C6XHyxwuRyMIckGv6XvDmtWPijQNO8Q6XIstpqcEVxEwOQUkUN1oA/h9+N3w8vvhT8VPEnw/1CJon0a9mhTcNpaIMSjfiuK8qr9rf+CxXwRHh34j6J8YdMt8WniCH7Lduq4Anh+6zH1YH9K/FV8Z4FAAn3hX9vX7Kn/Jtvw1/7AFh/wCiVr+IVPvCv7ev2VP+Tbfhr/2ALD/0StAHv9FFFAH/1P38ooooA+E/+ClH/JmPxE/642v/AKUx1/Hi33j9a/sO/wCClH/JmPxE/wCuNr/6Ux1/Hi33j9aAG0UUUAFSKcYI7VHRQB/SD/wRw+Ny+IPh9rvwY1W5zd6BN9pslduTbTkllX2Vsn8a/bhCSua/jQ/YN+MsnwU/aS8La/NN5Wm6lMun3gJwpiuCFDN/unmv7JbW4jubeO4t23xSgMrA5BDcg0AXaT1pR0ooA4nx94SsPHvgvWvBeqor2utWk1q+4ZH7xSAfwPNfxAfFzwJqHw0+I/iDwTqUZjl0m8lgwwxlVY7T+Ir+7EqOg+uK/mS/4K+/BRvCHxg0/wCKenW+yw8VwgTMq/8AL1Fw2fcigD8dKKcwwxFNoAKKKKACiiigAooooAkTnj0r+lH/AII3/CIeHfhTr3xV1CIrc+JbnyYCyji3g7qfRjX84mh6Vda5qNno1kC099PHBGAM5eRgo6fWv7HPDFlo37KP7IVus5W3TwpoRlfYcbrlo8/LnuXNAH2FHyM1JXxf+w1+0JP+0X8CtO8W6nOJNZtJZLW+4wRIjErke645r7Njztweo9aAH1VmXngdO1Wqayg8kUAfyU/8FP8A4NH4X/tLalq9nCseneK0F/EVUhQ7cSAnpuzzXl3wqg/YovdGsLT4rL4hsdWbC3E1nIjQ5J6gEZA+lftn/wAFdPgz/wAJt8D7T4jabbh7/wAIzh5H7/Z5eGH51/MDIQDhRigD+jD4bf8ABL/9jv4veGLfxf8AD/xZqOqaZcAEPHOpKMf4XGMgj0Neg/8ADm39nPI/4nGrkH0mHX8q+GP+CRPx9k8IfFK++Dut3IXTPFEe61DnhLqPkAZ4G4V/TDtwcdutAH85Xx9/ZL/4J+fs7Xz6N428WazcawFDfYbRw8wB7njivzh+Mw/Za/slE+CMGtjUBJ8z6k6FPL78DvX1r/wVp+Gep+Ef2jz4zcvJY+JrZHRz91Xi+UqDX5XF2ByOKAJNik9OB1r3n4aXn7PMOmeR8UtK1W5vTJ/rrGcImz/dI614CHcd6kRnIOTxQB+3/wCzN+xr+w5+1DaXQ8Ea7rVrqdgoaexuJFEqqf4hgciva/H3/BMv9jX4XiyHjHxhqFhPfyrDbwmdWmmdjgBIwMnmvmv/AIJK6Q/hXVviB8a9Wk8jR/D+mOjsxwrMRu4PTIxVT9m7xB4r/bW/bui8ceJpnudF0CaS8jt2YmOCCA4iCjoMnBoA/fHw5o/g79n/AOCSaZpDC20Pwvp7OjS8EhE3Zf8A2m71/L38HbAftIftXax8RfF7b9EsLm41vUHc/IttbsWRST2OAK/bv/gqb8Yx8M/2crrw1YT+XqXiyRbKMBsN5R5dvpjg1+Mlmn/DP/7F1xqrgQeJ/i5cG3hOMSJpsH3z6gOePegD5L+PHxLvfi18WvEXjq7YlL25YQAcBLeP5IlA9AoFf0pf8Es/jcfij+z3beFdUuDLqvguQ2j5bczQNzGT7AcfhX8pDuwIOTX6V/8ABLf44t8LP2iLTw5qVwY9J8Wp9hkUthBMeYmP48fjQB+9v7fnwZi+NP7NfiXR4IRLqekxHULMhdzCW3G7C+m4ZFfx13cbxTNFImx0JUj0I4I/Ov73bm1t760mtJ1EkUqlSDyCrgg/zr+Mb9tT4PTfBP8AaJ8V+EEi8uwe4a6tOMKYZ/nAX2BJFAHyon3hX9vX7Kn/ACbb8Nf+wBYf+iVr+IVPvCv7ev2VP+Tbfhr/ANgCw/8ARK0Ae/0UUUAf/9X9/KKKKAPhP/gpR/yZj8RP+uNr/wClMdfx4t94/Wv7Dv8AgpR/yZj8RP8Arja/+lMdfx4t94/WgBtFFFABRRRQBbtpZYXSaF/LkiYMrDghgcgj6EV/ZR+wx8Zovjb+zj4V8SzS79Qs4Fs7wA5Pm242En/eAzX8ZoJHSv28/wCCN3xt/sXxrr/wV1WX/R9bT7dZBm4E0Q2uoH+0vNAH9HynIpaji+4D2PSpKAGkda+Af+Cjnwa/4XD+zXrotIRLqvhv/iY2pxlsR/60DHcrX6AVk6tYWep2Vzpl9GJLa6ieKVT0ZJAVYflmgD+CC4jMUpjYYK8EdwfQ1BX0z+1r8ILn4K/HrxX4IeIpbQXbyWpIwGglO5SPXrXzOwwcUAJRRRQAUUUUAFFFSKMjnFAH3p/wTg+Eg+LP7TvhyC7haTTfD7HUrkjt5X+rB9i1frb/AMFg/jAvhL4OaN8KtOl2Xfim482ZVP8Ay7W/Ygdi1c//AMEbvhB/wj/w18Q/FzUECXHiC4FtbFlwVgg6kN6Ma/L3/gpV8ZD8Wf2nddjsp/M0zw3jTbfHT9198/8AfXegD6Z/4I9/Gj/hGPixrXwj1G42WviiDzrVSePtMPUDtkrX9LcXC49K/hg+CnxC1H4W/E/w18QLByj6NfQysQcZj3Depx2K5r+3nwd4m0/xj4V0nxVpMomtNWtormN16FZFDcUAdXSHpQOlLQB5v8U/Bdh8Rfh7r/gnVED22sWctu3qCynBH0NfxB/Enwhf+APHeueC9SUpcaPdy2zA+iMQD+IxX93kqjP86/ls/wCCtPwXHgH49R+PbCHbYeLoRISBhRcR8MPxHNAH5sfDjxjqfw+8a6L410eQx3ej3UVwhHX5GBI/EV/bp8I/H2n/ABR+HHh3x7psiyw6xZwznacgOyjePwOa/hbDbFZegPNf0p/8EfvjcPFHwt1T4S6ncb7vw1KZrZS2SYJeoA9jQB6f/wAFW/gt/wALH+AD+MdOtjNqfhGX7Su1csYjw4+mK/lYmbcwI4Ff3ieMvDdl4y8K6r4X1KMS22pW0sDqwzlZFI6V/Ep8ePhzffCf4s+JPAN/E0R0q7kSMMMExE5Q/TFAHkNTwqWO0DO7gfU9Kgr6B/Zf+GFz8XvjZ4Y8FxLmC4uo5Lg9lhjO5yfbAoA/RD4i6qP2ZP8Agn14d+H9i32fxJ8UZGu7nn94tsw/MDFfX3/BHb4TN4f+GfiH4o39uUn12dbeB3H3oYuWKn0zxX5V/twfEZvjN+0e3hDw2d2j+HDFomnRpyP3WEYgDjk+lf0lfD3TNK/Zl/ZP02O52wReG9G+0THpmYx7zn3yaAPx1/bs1W+/af8A21/C/wAB/D0jzWOjSRwTFfnVGc7pXx0+VRg1z/7Zn7LX7QPxR+JNnpfgTQbdvCHhGxh0zTNt5AoZIl+Zyu7gsawvgHrVx4R8DfGD9tzxYduq6m9xZaIz8M1xdsRuQH+6pHIr8vrv4l/EC4uJbqTxDfeZO7SPi4cfMxye/qaAPp8/8E+P2oj18OW//gbB/wDFVr+Hv2FP2rfDGu6f4g07QYYbqwnSeJlvoAQ0Z3dd3tXyB/wsbx9/0MN//wCBEn+NPX4heO3B3+Ib8j/r4k/xoA/t++F2p63rPgHQb7xJEkGryWUP2uON1kVJwoDruXg4NfjJ/wAFl/gr9t0Pwz8bNLt/3tg50++YDnypPmjJPopBH41q/wDBHz4+X/iTSfE3wf8AEl/Jd3tmRqFm0rl3MbcSDJ7KcV+pn7SnwrsfjV8EPFXw/v4lkk1GzlNuWGds8YLxsPxAoA/iKYbWAxiv7d/2Vf8Ak234af8AYA0//wBErX8UGv6PeaBrN3omoRmG6sJ5IJUbgq8bEMDX9r37Kn/Jt3w1/wCwBp//AKJWgD6AooooA//W/fyiiigD4T/4KUf8mY/ET/rja/8ApTHX8eLfeP1r+w7/AIKUf8mY/ET/AK42v/pTHX8eLfeP1oAbRRRQAUUUUAFeyfAT4lX3wh+LPhj4g2MhQ6VeRvLgkZhJ2yKfYg143U8bALzzQB/eh4Q8Q2Hivw1pniTS5PNtNSt47iNh0KyKGB/WukHSvy3/AOCVXxuPxK/Z4t/CWpXJm1TwdJ9jfccuYTzET7Y4H0r9RkJK80APqN1U8kZqSmt0oA/Aj/gst8Fd3/CN/G/SoMHH9n3zAd15jY/hxX8/8gIcg9a/tk/au+FVr8ZfgN4t8ESxCSee0ea2yM4nhUuuPc4r+KvWdOutH1S60q9Qxz2kjROpGCGQ4INAGZRRRQAUUUUAFbeg6ReeINUstC09C9xfzxwRgDOXkYKOn1rEr9Bv+CafwhPxY/ab0KS7gMum+GM6lcHtuTiMH6tQB/QLfTaR+x7+xPtTZav4e0MIn9172dMD3yWJr+QjW9Tu9a1e81i/cyXN7K80jMcktISx5/Gv6Ef+Cynxj/szwr4Z+C2lzgS6m5v71EPIij4jUj0J5FfzuvyaAJYmIUjOBX9VX/BKv4z/APCxf2cbbwnfTiTVPB0xs3BbL+S3MTH2xxX8pwYgYFfqj/wSa+Mn/Cvv2hT4K1Gfy9O8ZQG3wThRcR/NGT79hQB/VNESVyakqKHOznrUtADGUHk9RX5q/wDBUP4Mj4o/s46hrllB5mqeFGF9EQOTGvEik+mK/S2ua8V6DZeJ/D+o+G9QjEltqVvJBIrDKkOpHP50AfwWyEg8cD0r7b/4J+fGqT4LftIeHtWuZfL03VpPsF2M4GyY4BP0NeC/tCfDa9+Efxj8U+AL2No/7LvJFi3DBMTMSh+mDXk+n3dxY3cN3auUlgdXRh2ZTkUAf3wRSpPEs0LBkkUMrDuGGQR+Ffzo/wDBYf4HDRPGeh/GXTIMQawn2S8YDgSpyhJ9xxX69/sRfGSH43fs7eGPEzzeZqFpCtld5OSJYBtyfqKm/bU+C8Hxy/Z/8S+FPL330EDXNocZYSxDcPpnFAH8YxVMjA4Pav0y/ZAig+C/wQ+JP7S2pRhbmK2OkaRuIybm5G0sue6jnivzog0PUJdcTw4Iib4z/ZvL7+Zu2Y9etfoD+2Zf2/ww+HPw6/Zm0lhG+i2Sapq4Q/evLpchXHqooA5n/gnt8Lbv40ftS6FLqUTXVppkzaneSHnBQ7snPXLV+2P/AAU88eajbfC7RPgr4X+bWPiBfxWKxpnd5CsNxGPyrwX/AII3/Cb+yvBPib4u6hDtfU5Vs7YsvIjj5Yg9wTX1Npvw61D42/tcaj8XfENq/wDwjnw7g+x6TFIDtuL05LyqDx8vSgD8d/8AgoBrunfDDwb4A/ZR8MSBbfwvZpeamq972YAkN7jNfljKRnAr6T/a11zW/En7RvjzU/EIcXR1KaMK4wwSM4Uc9sdK+bJMcEDFAEVKCR0pKKAPrz9hv4uzfBr9pDwl4meXy7C5uUsrvJwvkXB2MT/u5z+Ff2YQtDdQCeEbo5AHU/3gwBBr+CLTppra6iubckSwurpj+8pyP1r+339nLV9T1/4GeBtY1kub270ezkm3jDb2jGSc0AfzLf8ABTj4Ht8KP2ldT1nTrYw6P4vH9oQMBhPObiZR77ufxr+lj9lT/k2/4bYPH9gaf/6IWvnL/gox+zJc/tD/AATmfw1brL4n8Nsbuy4+aVR/rIgf9ocgeoFfSv7M1jf6T8Afh/pWpQNbXVnotlFLG4wyOkYBVh2I70Ae80UCigD/1/38ooooA+E/+ClH/JmPxE/642v/AKUx1/Hi33j9a/sO/wCClH/JmPxE/wCuNr/6Ux1/Hi33j9aAG0UUUAFFFFABShivIpKKAP04/wCCV/xr/wCFYftE2/hbUbjytK8ZRfZGBPy/aF5iP48iv6v4f9WK/gq8La/f+Fde03xLpLmK90u4juIWU4IeNgwr+239n34oWXxf+EPhfx/YSK66pZxtJtOQswGHX8CDQB7bR1pB0paAIJUDAhhlfSv5E/8AgpN8Ef8AhT37SOtz2cHlaT4kb7fbEDCgy8so+hr+vIgHrX5F/wDBXP4Ijx18FbT4laZCH1DwjL+8wMs1vL1/AHmgD+XlutJTm6802gAooooAsRIhHzCv6U/+CQPwgj8IfBzWfitqkXlXPiaciJ3wAtpB/ED6E5Jr+c/wb4b1Hxj4k0rwrpUZlutWuorWNVGTmVgvH061/Wb8Y9Y0j9kv9iG6sLA/Zp9M0dNOttgAY3U6bScfUkmgD+c39u34xT/GX9pTxX4gilL6fYzmxtBncoit/l+U+hIzXx0SWOTVzULiW7u5Lqc7pZWLuT3Zjk1SoAK7b4eeLr/wF400TxnpbmO50a8huUYdf3bAn8xmuJqzBwCaAP7rvhV45sfiT8PPD3jnTG3W+tWUNwOmQXUbgcdwc16LX5F/8EjfjIfG3wIuvh5fXAkv/CFyURT977NLyh/Piv1wjYsuT1oAkqGUbiFHpU1IwyKAP5t/+CxHwWXQfiJoPxb062Itdei+zXUijgTR9Cx9SK/FN18slQcg1/Yf/wAFBPg7H8Yf2bfEenwRCTUdHjN/anBJDw8nAHqK/jyufMSVkkXYy8FcYwR1FAH7a/8ABHT42to3jXXPg1qlxi31uP7TZqzcCePqFHqwr+iuXZLG0ci7lcEEe2O9fw7/AAH+JWpfCX4q+HPHmmSGOTTLyJ3wcAx7gHB9iK/tr8HeI7Hxj4V0rxVpkgktdVtoriMr02yKG/nxQB+AniT9lCy8C/t3a14s1a12+C9JtpPE7yMMR/uwWKE9Ad+MCvyZ+K/jfV/jf8Zda8WSFpJvEF+VgQktiNn2RoPYDFf0Gf8ABWf42WHgL4SxfDzSHSPXfFx8uZ14lW1Xlskc4PTFfjb/AME/vhK/xe/aX8MabLCZLHSpBfXJxkKkPPI9zQB/R98NLPS/2Sv2QNPuNRVEPhzSTd3CkgB7iRN5X6kkCvx/b/gst8VLeSRbDwdpkcLOzLgEE5PU47461+wH7aHwb8b/AB1+FsXwx8I6nBoem306Nqd1LwqWkXJC+/Ffgt438J/sKfADVX0O4l1H4q6zbLsuFhl8iyRxwcOvJIoA4X4tftp+HPjXeNqnjb4VaK+oOctcRBo5XP8AtFetfCmtXVre6lcXdjbrZ28sjMkKnIjU9FBPpX2xp3xk/ZC/tBzqvwZlNixAUR37iRRnqT3r6m8B/smfsdftY21yfgX4tuvCXiVlBXStQIYIQMkLnlhn0oA/GynqAevOK/U7w5/wSx+NCfE+58K+NYltPDdjBNcvqsJykkcakhVHZie1fmPr9gmk61fabCSUtZ5YgT1IjYrz+VAHuXwg+Mfgr4YtbX+o+AdP8Sanayb0mvCzL7ZXpX6J23/BZj4safbxWdj4O0qCCFQiIgYKqqMAAdgK/GLNGTQB+0g/4LP/ABim+U+FNN74+91r+gT4M+Mbn4hfCvwp46vYEtrjX9Otr144/uIZ0DbR9M1/CyhJIGa/t5/ZUAP7Nvw0/wCwBYf+iVoA+gB0ooooA//Q/fyiiigD4T/4KUf8mY/ET/rja/8ApTHX8eLfeP1r+w7/AIKUf8mY/ET/AK42v/pTHX8eLfeP1oAbRRRQAUUUUAFFFFADldl+6cV/RZ/wRt+Ng1nwfr3wZ1WcG40SUXloCeTBJ94D/dav50a+vP2H/jFJ8Ev2ifC3iiWXy9PvbgWV4CSFMM525OP7p5oA/s7hBEYBqWqNjdR3ltFdQnMc6h17jDDIq9QAVw3xE8Hab8QvBOt+C9WiE1trFpLbsrdPnBAP4HBruaYyr370Afwo/F3wDqHwy+JPiDwNqcZjm0m7lhwRjKqx2n8RXmrDBxX7P/8ABYH4I/8ACJfFPSvi1plsBYeJ4tlwyjgXUXBz/vDmvxjkGG9aAI6cAMU2pUx3OKAP0w/4JZfBn/hZn7Rlr4l1CDzNK8IRm8diDt888RjPqOtfX/8AwWV+MQefwp8FdOuMeUDqV6i+rfLED+HOK+mv+CUHwotvhp+ztc/EbV08i58VSPeO7AjFtCDtOD0+UE1+CX7YnxcufjJ+0N4u8Z+YGtnu3gttpyohhO1duemcZoA+YpTl8dh0qOlJJOTSUAFODFRgU2igD9J/+CXXxkPwv/aV07SL6YR6b4tjOny7iQokPMZx3OeK/rSTO3mv4KvCevXvhfxDpviLTXaO6024juI2U4IaNg3Br+3X4CfEi0+LPwi8LePrKRXGq2UTybTuxKFAcE+oNAHsdFFFAGTq1hDqdnNp1woaK4jaNge4cYINfxXftc/Cm4+Dfx/8WeC5E228d289ucHBhmJZcZ9M1/bHIgbmv5+P+CyvwWEdz4b+NmnQBkfNheMvByeYyR9eM0AfgpGTgjOK/qX/AOCWnx6tvHH7Os3hTWbv/TvBJKOXbkWp5ViT2HSv5Z3wuNvGa9H8A/F34h/DODVLbwVrM+lxa1Cbe6WJsCSM9QaAPoT9ub46XHx3/aB8Qa9DN5uk6ZK1lYgHKiKE4LD/AHjX6v8A/BG34PnTfCHiX4vX8OJtTkFlaswwwjXlyD6HpX89+l2N54g1W20yLMt1eTJEnclnbHP51/an+y38MLf4P/Ajwl4GjjWKa1s45LjbyDNKNzHP40AfHv8AwVN+OOr/AAn+BI8OeGrn7NqXimX7KXDEOID98rj2r+VeeSRn3uxLNknPUk+tf0Z/8FnPAeqap4D8I+OrRHktdHuZIpgoJC+cMBj6AV/OXMMEZ696AIxI4710/hHxb4g8F69aeJfDV9Jp+oWMiyRSxMVYFTnt29q5WnBivSgD+ub9jf8Aav0/9pr4C6lNqsir4q0Ozkh1CIHl/wB2QsoH+1jmv5PfGYZfFmsqf+fy4I/GRq+j/wBjv9oa6/Z7+KI1+6kkOiajbTWd/CnR45VKqSP9knNfM/ie7gv/ABDqd9bZMNzdTyoT12u5I/SgDCooooAen3hX9vX7Kn/Jtvw1/wCwBYf+iVr+IVPvCv7ev2VP+Tbfhr/2ALD/ANErQB7/AEUUUAf/0f38ooooA+E/+ClH/JmPxE/642v/AKUx1/Hi33j9a/sO/wCClH/JmPxE/wCuNr/6Ux1/Hi33j9aAG0UUUAFFFFABRRRQAVbtJXhkWaJ/LeMhlYdiDkH8DVSnB2AwKAP7I/2CvjOnxo/Zx8M63NIG1DTohZXYzkiSD5ckn1xX2qpJHNfzYf8ABHX42/8ACPfELXPg9q1wVttfi+02asePPi4cAe681/SbEcp9KAJKQ0tFAHw3/wAFAvgxH8aP2cfEWmW0HnapokZ1GzwMtviGXA+q/wAq/jwu4ZLed4pQVdSQQeuRwa/vjvbWC7iltLlQ8M6FJFPQqw2kfiDX8Zv7bPwZn+CP7RHinwoYCljNcNd2bYwGgmO5cfTNAHyLXofwt8D33xH8e6B4H01PMudbvYbZRnHDt8xz2wM15+VFfrp/wSH+DbeNfjZffEe/t/MsPCUBEbEAr9pm6ZB9F6GgD9eP2tPGWn/su/sY3ukaMRb3I06HRrIIQreY6bWYeuBnNfyMXMjyytLIdzuSxPqScmv3D/4LJ/GN9U8XeG/g1ptxm30mI3t3GpBXzpeE3ehA7V+HEh3PmgCOiiigAooooAkQ449a/pO/4I7/ABnk8SfC7W/hPqF0XufDc4ntUYji3m6hR6A9a/muz2r7z/4JyfF9/hJ+014emuJdmna+f7NuRxgrNwpJPHDUAf2CRsWXNSVDAd0YOQQehHcdqmoAQgHn0r5V/bI+EcPxp/Z98WeDvKEl39le4tuBuE0I3Lg9s4r6rqldxJLE0LruV1IYHoQeMUAfwPalaXFhezWN0uya3do3U/wshww/MVTWvtr9vz4Ny/B79pPxLpkURj03V5DqFoSNo2THLAAehr4rCDPFAH3V/wAE6/g+/wAXP2lPD9tPAZdO0R/t9yRyAsXIzn3r+sK8+InhPS/GumfDu4vY4da1SCSe3t8gMY4hzx/KvyZ/4I8/BxfDXwz134t6jCUuddmFvbs6jiCLlip68nivzx/bO/al8Tf8Np3XjzwPfNEfBUyWdqQSA3knMit2IJ4NAH9N/wATPhz4V+LvgnUvAvjG1F3pmqRGORCOVJ6FfQjrX8zn7UP/AATF+L/wj1K71z4e2b+KvC+5nVoBuuYUJyA6Dk49q/cX9kz9tj4a/tKeFINl/DpPiyBFF3p8rhWMmOXjyfmB9ulfbcISZNx5DfyNAH8F2paDqmj3b2GrWktncxkhopkMbjHqGArIkULgDrX9ufxP/Zh+BXxhtp4fHfhCyvZZlKm4WMRTjPUh1wc+9flZ8a/+CNnhXUxPqXwW8RSaZPhmWyvxviPoqyDkfU0AfzuAkdKCScZ7V718bv2bfix+z5rx0T4k6LLZBifJuVG63mGcZSQcH6GvB3ABwKAGUUUUAPT7wr+3r9lT/k234a/9gCw/9ErX8QqfeFf29fsqf8m2/DX/ALAFh/6JWgD3+iiigD//0v38ooooA+E/+ClH/JmPxE/642v/AKUx1/Hi33j9a/sO/wCClH/JmPxE/wCuNr/6Ux1/Hi33j9aAG0UUUAFFFFABRRRQAUUUUAeufA74j33wl+Kfhn4gafIY5NHvYpXwcZiLAODjsVzX9uvgnxLYeMPCmk+J9LlWa01S2iuI3XkFZFB4r+DeEDG49s1/VD/wSm+Np+I37P0fg3UboSap4PlNoykkv5B5iJz2xQB+qVFRxMXQMe9SUARuqnk9q/ED/gsd8Ev7Z8HaB8atLgLXGkSfY70qv/LJ+UZj6A8V+4R5FeL/AB++Gtj8XfhH4o+Ht6uRq1lKkZ27isqjdGR77hj8aAP4eT5bHOMDr+Ff1c/8E4fhdbfAv9le28V67F9lu9aik1a7ZwFZYtpZVz6bRxmv5zPhF8EtZ8Z/tFaP8G54XE7ar9nuvl3FIoHzIWHpgYP1r+kL/goH8SbH4Dfsk3fhvRHW2uNZhj0a0UAr+72gSYx0+UcUAfzQftKfFC++MHxv8WeP7yTzP7RvZfL4xiJGKoMfQV4USScmp7kqZTtz+PXPeq9ABRRRQAUUUUAFa+jahcaTf22qWjbJrOVJkOcfMhyOnvWRUiPgEfjQB/bZ+yn8WLf4z/Abwl47hcPNdWaRXGBjE8ICOPpkV9GV+Df/AARn+Mq3mieKPgxqFxtntXGo2isSSY24kAz0Ar94Y2LA5oAfTGUNyafQelAH4jf8FjPgx/bvgLQ/i7pkG640GX7PdFF58mXozN6A1/PL4a0K78TeINP8O6cpkudQuI4UAGcl2Ar+2f4//DXT/i18JPE3gTUIllXU7OVY943BZQpKHHrmv5ov+CfXwAu/FP7XUOg+IbNmt/BM8s14H+UiS3YhPzIBxQB+8+rT6R+yZ+xk6q0ds2gaNtJAIVrqSPnj1LGv4/8AXNYutZ1i81i7YvPezSTyFjuO6Rix5P1r+hj/AILGfGI6R4K8P/CHS7jZLrEpubtEfDeTH0V19Ca/nvm8OapBotv4gmtJEsLqRoopiPkd15ZQfUCgCnpeu6xol7FqOj3ktjdQHcksDmN1PqGXBr9DPgt/wU8/aa+Fiw2GpanH4v02LA8nURmTHtKvPAr84JFCnAoV2Q5U4oA/qC+Dv/BXj4GeN2t9N+I9lc+Dr6TarSSDzbXd3Jdegz61+nfhHx14Q8e6XDrng/V7bWLOdQyyW0iupB6ZwePxr+EQTSA5zzX0V+zr+0r8S/2ePGVp4j8G6pLHZpIv2qyZyYJ4s/MpQ8AkdxQB/YJ8Zvg14J+OPgi/8D+NrGK7tbuMrG5UGSGQjh0PUEGv44P2jvgvrHwC+Let/DTWDvOmynyJf+esDcxv+I61/Zd8GviPo3xf+Geg/EXQWBtNat0lCqchG6On/AWBFfgb/wAFoPCdjY/E3wf4thUCfUrKSF8YGREw25H40AfifRTmGOKbQA9PvCv7ev2VP+Tbfhr/ANgCw/8ARK1/EKn3hX9vX7Kn/Jtvw1/7AFh/6JWgD3+iiigD/9P9/KKKKAPhP/gpR/yZj8RP+uNr/wClMdfx4t94/Wv7Dv8AgpR/yZj8RP8Arja/+lMdfx4t94/WgBtFFFABRRRQAUUUUAFFFFADg7AADtX6W/8ABLr41N8L/wBoiz8O6jcCHSvF6GykDsQnnjmI46Ek8V+aFdJ4Y1u+8M61p3iLTJDHdadPHcxkHHzQtuHI5APSgD+9SI5QHOakrw79nf4oWPxg+Dfhfx/pzq6anZxPJtJO2UDDrzz1r29SSOetADqrSLhsjJz/AEqzTHHegD87fh3+yDY+EP2yvF/x5jtoxpt/bRmzXYRtuZxmZlx+Rr8pv+Cv/wAZY/F3xl074X6dPvs/CcA89VYgfaZeWBXoSBxmv6N/HfinTfA/hHWfGOqyrDaaPaTXMjt90eWpIB+pxX8Q/wAYvH+o/E74l+IvHGpSGWXVryWYEsWwrMdoBPYCgDzaXG7K1HSkk9aSgAooooAKKKKACiiigD67/Yg+MNx8Fv2ivCvihp/Ksbm5WzvAW2IYZjtO/wBQM5xX9mVlcxXNvHc27B45lV1YdGVhkEfhX8D1nLLBKlxE214WDqR2ZTkV/ZZ+w98YE+M37OPhTxK0gkv7W3WyugWy3mwDblvTIoA+xKKYhJyD2p9AFWaNWzk4r5v+Fv7O3hH4T/ETx38TNI2pceMpUmlQKAsIQZbBPdjya+mGUEc183/tWfFC0+D/AMB/FvjO4m8uS3s5I4SRnMsg2qPzNAH8u/8AwUE+L8vxc/aY8S38EpksNHf+z7bOPuxH5iCOuTX1Z8A/2eZf2hP+CffiSDRoBL4g8OatJe2QA+ZiqZdAfcdq/IbVL+fVNRudSum3TXUjSuevzOSx6+5r+k3/AIJF6vpGjfsza9e65eQ2VoNXKtJO6og3JgZLECgD+avUrS4sLyWxu4zDPbs0ciMMFXU4II9c1Rr99P8AgoH/AME8rnxDe3nxy+Alot+Lr99qGnW3JctyZoQODkclRX4S6lot/o93JYataS2dxExR45FKOrDqCD0oAxamiHBbOMdD71IkSMCDnI/Wvqv9lz9lP4i/tH+NrDSNA02aLRElRr3UJEIghiBy3zYxkjoKAP6Sf+CakF1afseeC1uFKl/PZQRghWkP/wCuvx//AOCwXxIsPFHx00jwVp86Tr4bsh52058uaY5Kn3AA/Ov1P/aD/ap+FH7E3wgsPh74UuINS8Q2FoLTT9OicFwwXb5sxH3RnnnrX8r/AI58Ya9498Wap4x8TXDXWpavO9xNIxzlnOcD2HQe1AHKN6+pNNpSc0lAD0+8K/t6/ZU/5Nt+Gv8A2ALD/wBErX8QqfeFf29fsqf8m2/DX/sAWH/olaAPf6KKKAP/1P38ooooA+E/+ClH/JmPxE/642v/AKUx1/Hi33j9a/sO/wCClH/JmPxE/wCuNr/6Ux1/Hi33j9aAG0UUUAFFFFABRRRQAUUUUAFSo5Ucd6ipQSKAP6Jf+CNvxsGq+F/EPwX1SYtPpEgvbMFiT5Mn3gAegVq/dKI5T1r+Lv8AYn+MMvwV/aH8K+KpJzFYXNwtleAEgGGc7cnHXBIr+zjTbqK8soLq2bfDOiuh9VYZFAGhTW6U6q08pj9MDJJPQAdaAPy0/wCCsPxo/wCFc/s+jwXps/l6n4wm8ghWw4t4+XOO4J4r+VpzubPTNfo7/wAFMfj6fjR+0JfaVpdwJtE8J5sbUq2ULr/rGH1avzhY5NADaKKKACiiigAooooAKKKKAJEYryK/dH/gjV8Z/sHiLxJ8F9SmxFqSfbrNScDzI+HHPcivwrBxX0D+zB8Urz4O/G7wr47t5CkdleRibAzmFyFcHp2NAH9usIIU85zUtYmhara61pNnrFg4ktr6KOeNgc5SRQw/nW12zQA1yRx0zX4W/wDBZX4wfYfC/hv4QWFwBJqUpvLpFbDCOP7oZe4Jr9wtRvYLC0mv7uQRxWyNIzHjCqMk1/Gv+3F8bZPjl+0L4h8TwSF9OspDZWmTkeXAdpI+poA+Q2Y9ulepW3xk8fWnwvk+EFpqJg8MzXf22SCMbWkmAwNzA8geleVFy3Wm0AfW3wi/bc/aU+DESWnhDxdPNYRDCWl7/pUKj2DncPzr2PxR+33D8RdOWL4q/CHwz4m1FlIe+Ae1mYnqf3Q6+5zX50BiBgfnQWJ60AfZGgftHfCLw9em/tPgdot1JzgXl9cTRg+oXatdJ4o/4KGftCX2iSeFvBVxY+BtEfhLfRbZYGVem0ycluO5Ga+E9xpCSetAGpquuaxrt/Lqut3suoXk5zJNO5kkY9eWYk1mM5flutNooAKKKKAHp94V/b1+yp/ybb8Nf+wBYf8Aola/iFT7wr+3r9lT/k234a/9gCw/9ErQB7/RRRQB/9X9/KKKKAPhP/gpR/yZj8RP+uNr/wClMdfx4t94/Wv7Dv8AgpOR/wAMafEQMePJtf8A0pjr+POQfOcdKAI6KdijFADaKdijFADaKdijFADaKdijFADaKdijFAFq1kkhZZonMciEMjA4IKnOc+xr+xH9gL40p8aP2cfDur3E4l1TTIxZXfOWEsPy5OfXFfxzqSvQV+z3/BHr43Hwz8TdZ+E2r3IS08RRfaLVWJx58XDAdskYNAH9K247fcV8ifts/HS3+AnwB8R+KluFi1S8heysFIyWnmG3OOM7QSa+sZHlCssfJxkGv5mf+Ct/7QP/AAnfxXs/hLo10X0vwkn+kBT8r3T/AHuO+3pQB+QupX9xqd/cajeNvnuXaR2PdmOSaoVK4BbIHB6UzFADaKdijFADaKdijFADaKdijFADaKdijFADasQO6HdH1FQ4pQzLwOlAH9c//BNX40N8Wv2a9HtbucTan4YJ0+fIwxCcxk8nt3r9DQzH6Gv5gv8AgkP8aG8FfGm9+G+pXHl2Hi2HZGpB/wCPiPlec4APev6c/M2pmQ7eCTz6e9AHwF/wUh+O6/Bj9nrU4NOnEWteJM2NqM/N+8GHb1AA71/ItctI8pklJZn+Yk9TnvX6af8ABUf4+H4r/H2fwppFyJ9F8IqbZNrbka4P+sI+nSvzIYs/WgCOinYoxQA2inYoxQA2inYoxQA2inYoxQA2inYoxQAqfeFf29fsqf8AJtvw1/7AFh/6JWv4iEUdc81/bt+yr/ybf8NR2/sDT/8A0StAH0BRRRQB/9b9/KKKKAPNPiz8LfCnxo8B6r8N/HEUs2i6ysa3Cwv5b4jcSDa2DjlR2r4cX/gk3+x/j/kFap/4Hf8A2Ffpd0ooA/NH/h01+x+f+YXqn/gd/wDa6P8Ah01+x/8A9AvVP/A7/wC11+l1FAH5o/8ADpr9j/8A6Beqf+B3/wBro/4dNfsf/wDQL1T/AMDv/tdfpdRQB+aP/Dpr9j//AKBeqf8Agd/9ro/4dNfsf/8AQL1T/wADv/tdfpdRQB+aP/Dpr9j/AP6Beqf+B3/2uj/h01+x/wD9AvVP/A7/AO11+l1FAH5o/wDDpr9j/wD6Beqf+B3/ANro/wCHTX7H/wD0C9U/8Dv/ALXX6XUUAfmj/wAOmv2P/wDoF6p/4Hf/AGuuv+H/APwTY/Zl+GHjDTPHPhC01S11XSZRNA5vdy7hxhhs5B7jNff9N2igCFoV2EZPIxnuK/PTxP8A8Ewv2WPGfiPUPFPiGy1W51HU5nnnkN996Rzkn/V1+iRGRikCgUAfmkP+CTP7HwGP7L1T/wADv/tdL/w6a/Y//wCgXqn/AIHf/a6/S6igD80f+HTX7H//AEC9U/8AA7/7XR/w6a/Y/wD+gXqn/gd/9rr9LqKAPzR/4dNfsf8A/QL1T/wO/wDtdH/Dpr9j/wD6Beqf+B3/ANrr9LqKAPzR/wCHTX7H/wD0C9U/8Dv/ALXR/wAOmv2P/wDoF6p/4Hf/AGuv0uooA/NH/h01+x//ANAvVP8AwO/+10f8Omv2P/8AoF6p/wCB3/2uv0uooA/NH/h01+x//wBAvVP/AAO/+10f8Om/2PwP+QVqh/7fv/sK/S6jrQB+fHgn/gmh+y98PvFWm+MvDFhqdvqmkzLPA5vSQHQ5GRsGR6ivvu7so761ltJiypMrKSp2nDDBwe1WgoFOoA/OLV/+CV/7J2u6pd6zqlhq093eyvNK5v8Alnc5Y/c9azv+HTX7H/8A0C9U/wDA7/7XX6XUUAfmj/w6a/Y//wCgXqn/AIHf/a6P+HTX7H//AEC9U/8AA7/7XX6XUUAfmj/w6a/Y/wD+gXqn/gd/9ro/4dNfsf8A/QL1T/wO/wDtdfpdRQB+aP8Aw6a/Y/8A+gXqn/gd/wDa6P8Ah01+x/8A9AvVP/A7/wC11+l1FAH5o/8ADpr9j/8A6Beqf+B3/wBro/4dNfsf/wDQL1T/AMDv/tdfpdRQB+aP/Dpr9j//AKBeqf8Agd/9ro/4dNfsf/8AQL1T/wADv/tdfpdRQB+Z5/4JN/sgKQRpWqE/9f3/ANrr9BfBnhTSPAXhXSfBnh9Gj03RbaK0t1dtzCKFQq5OBk4HJxXV0hAPWgBaKKKAP//X/fyiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAP/2Q==" alt="WVAS Logo" class="logo-img" />
+    <div class="header-text">
+      <div class="eyebrow">Welland Valley Art Society</div>
+      <h1>Exhibition Guidelines &amp; Conditions of Entry</h1>
+      <div class="note">Please read this before completing your online entry form</div>
+    </div>
+  </div>
+</header>
+
+<div id="dates-bar">
+  <div class="inner">
+    <div class="date-item"><span class="date-label">Entry Opens</span><span class="date-value">Sun 23 Aug</span></div>
+    <div class="date-item"><span class="date-label">Entry Closes</span><span class="date-value">Thur 24 Sep</span></div>
+    <div class="date-item"><span class="date-label">Hand-In</span><span class="date-value">Mon 28 Sep · 9:30–10:30am</span></div>
+    <div class="date-item"><span class="date-label">Private Preview</span><span class="date-value">Tue 29 Sep</span></div>
+    <div class="date-item"><span class="date-label">Exhibition Dates</span><span class="date-value">29 Sep – 17 Oct</span></div>
+    <div class="date-item"><span class="date-label">Collect Unsold Work</span><span class="date-value">Mon 19 Oct · 9am–12noon</span></div>
+  </div>
+</div>
+
+<div id="page">
+  <nav id="sidebar">
+    <div class="nav-group">
+      <div class="nav-group-title">How to Enter</div>
+      <a href="#submit">Submit Online Form</a>
+      <a href="#fee">Entry Fee</a>
+      <a href="#deliver">Deliver Your Work</a>
+      <a href="#collect-unselected">Collect Unselected Work</a>
+      <a href="#collect-unsold">Collect Unsold Work</a>
+    </div>
+    <div class="nav-group">
+      <div class="nav-group-title">Conditions of Entry</div>
+      <a href="#stewarding">Stewarding</a>
+      <a href="#media">Accepted Media</a>
+      <a href="#entries">Number of Entries</a>
+      <a href="#affordable">Small Affordable Art</a>
+      <a href="#browsers">Browsers</a>
+      <a href="#framing">Framing</a>
+      <a href="#prints">Prints</a>
+      <a href="#labelling">Labelling</a>
+      <a href="#sculpture-labels">Sculpture Labels</a>
+      <a href="#copyright">Copyright &amp; Photography</a>
+      <a href="#sales">Sales</a>
+      <a href="#loss">Loss &amp; Damage</a>
+    </div>
+  </nav>
+
+  <main id="content">
+
+    <div class="intro-block">
+      <h2>Autumn Exhibition 2026</h2>
+      <div class="venue">29th September – 17th October &nbsp;·&nbsp; Stamford Arts Centre, St Mary's Street, Stamford</div>
+      <div class="please-note">
+        <strong>Please note:</strong> Exhibitions are put on by committee and member volunteers. Any help you can offer on Hand-In day, Collection day or at the Private Preview is greatly appreciated. If you can help, please show up on the day.
+      </div>
+    </div>
+
+    <div class="section-group-label">How to Enter</div>
+
+    <div class="section" id="submit">
+      <div class="section-header">
+        <h3>Submit Your Online Entry Form</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>A link to the online entry form will be sent to you via email.</p>
+      <div class="highlight-box">
+        <strong>Form goes live:</strong> Sunday 23rd August &nbsp;·&nbsp; <strong>Closes:</strong> Friday 18th September<br>
+        Ensure you click <strong>SUBMIT</strong> at the very bottom of the form.
+      </div>
+      <p>After submitting you will see a summary screen that you can print or save with your entry details. This confirms that your entry has been received.</p>
+      <p>If you do not see a summary screen, please contact the Membership Secretary for assistance.</p>
+      <p>If you change your submission after entering, you <strong>MUST</strong> notify the WVAS Membership Secretary at <a href="mailto:WVASMembersec@gmail.com">WVASMembersec@gmail.com</a> before 25th September.</p>
+      <p>Changing submissions on Hand-In Day creates extra work and is unfair on the hanging committee.</p>
+    </div>
+
+    <div class="section" id="fee">
+      <div class="section-header">
+        <h3>Entry Fee</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>The entry fee of <strong>£10</strong> must be paid at the time of entry via the secure link on the form.</p>
+    </div>
+
+    <div class="section" id="deliver">
+      <div class="section-header">
+        <h3>Deliver Your Work</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>Hand-In is on <strong>Monday 28th September, 9:30am – 10:30am</strong> at Stamford Arts Centre, St Mary's Street, Stamford.</p>
+      <p>Please ensure your First Choice is checked against the information at check-in. If your work has been used in marketing, it will be designated as your First Choice.</p>
+      <p>Provide a list of all browser items — showing your name, titles and prices — on a separate piece of paper.</p>
+      <p>When handing in your work, please ensure we have your name and phone/email so we can contact you if you have unselected pieces.</p>
+    </div>
+
+    <div class="section" id="collect-unselected">
+      <div class="section-header">
+        <h3>Collect Unselected Work</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>It is essential for artists to collect non-selected work between <strong>1pm and 3pm on Monday 28th September</strong>. If you cannot collect it yourself, please arrange for someone else to do so.</p>
+      <div class="note-callout">Damage to any uncollected artwork is the responsibility of the artist — we are unable to store works in the Arts Centre. Please ensure we have your name and phone/email so we can contact you.</div>
+    </div>
+
+    <div class="section" id="collect-unsold">
+      <div class="section-header">
+        <h3>Collect Unsold Work at the End of the Exhibition</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>Exhibitors <strong>MUST</strong> collect unsold work between <strong>9am and 12 noon on Monday 19th October</strong>. Arriving before or after these times creates problems for the WVAS volunteers closing the exhibition.</p>
+      <p>Do not remove any work without first checking it out with a WVAS volunteer at the stewarding desk.</p>
+    </div>
+
+    <div class="section-group-label" style="margin-top:48px">Conditions of Entry</div>
+    <p style="font-size:14px;color:var(--text-mid);margin-bottom:28px;font-style:italic;">Submitting your work to the exhibition implies acceptance of these conditions — please read carefully.</p>
+
+    <div class="section" id="stewarding">
+      <div class="section-header">
+        <h3>Stewarding</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <a href="https://wellandvalleyrota.vercel.app/overview" target="_blank" class="cta-btn gold">Book Your Stewarding Slots →</a>
+      <div class="highlight-box" style="margin-top:4px">
+        <strong>Rota goes live:</strong> Sunday 23rd August
+      </div>
+      <p><strong>Stewarding is mandatory</strong> for all members as a condition of entering work in the exhibition.</p>
+      <p>Every exhibitor is required to steward for a minimum of <strong>3 separate time slot sessions</strong>. We need at least two people per session to cover the entire exhibition. If a friend or partner can help, even better — and if you can do more than three duties, please do offer!</p>
+      <p>If you haven't pre-booked your slots by Hand-In, please bring your diary with several dates in mind. Keith Aldridge will be available to book slots on your behalf.</p>
+      <p>Everything you need to know about stewarding and making sales is available online at <a href="http://www.wellandvalleyartsociety.co.uk" target="_blank">www.wellandvalleyartsociety.co.uk</a> in the Members' area.</p>
+      <p><strong>It is your responsibility</strong> to check your stewarding slots are correct and to arrange an exchange with another steward if you need to change your duty. Please ensure your contact details are correct.</p>
+    </div>
+
+    <div class="section" id="media">
+      <div class="section-header">
+        <h3>Accepted Media, Methods and Materials</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <div class="media-list">
+        Pencils/graphite · Metalpoint/Silverpoint · Pen &amp; Ink · Biro · Felt tip pens · Fine/compressed charcoal/homemade charcoal sticks · Chalks · Pastels/Oil pastels · Sanguine · Wax crayons · Watercolours/Watercolour pencils · Gouache · Powder paint/tempera · Acrylics · Oil paints · Cold Wax/Encaustic mediums · Etchings · Linoprints · Aquatints/Mezzotints · Screen Prints · Mixed Media
+      </div>
+      <p>Any of the above media may be combined and possibly further combined with other materials such as fabrics, frottage and collage.</p>
+      <p>3D art can be made by one of the four basic processes: carving, modelling, casting or constructing. <strong>Digital printing and AI-assisted processes are not permitted.</strong></p>
+    </div>
+
+    <div class="section" id="entries">
+      <div class="section-header">
+        <h3>Number of Entries</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <div class="highlight-box">
+        A <strong>minimum of 2</strong> and up to <strong>4 works</strong> may be entered for judging. <strong>We cannot accept single pieces.</strong>
+      </div>
+      <p>Maximum of <strong>ONE large piece</strong> (over 90cm in any direction including frame). Maximum of <strong>one NFS entry</strong>.</p>
+      <p>One submitted work must be designated as your <strong>First Choice</strong> and will not go through the selection panel. Please ensure this work is listed as your First Choice on the online form. Work used for marketing is counted as First Choice.</p>
+    </div>
+
+    <div class="section" id="affordable">
+      <div class="section-header">
+        <h3>Small Affordable Art</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>An extra work may also be submitted for the 'small affordable art' section. We aim to hang at least <strong>one piece per artist</strong> in the show, subject to the selection panel's final say.</p>
+      <div class="highlight-box">
+        <strong>Paintings, prints or drawings:</strong> frames or outside edges no larger than 11" × 9" (28cm × 23cm)<br>
+        <strong>Sculptures:</strong> no more than 8" × 8" × 8" (20cm × 20cm × 20cm)<br>
+        <strong>All Small Works must be priced at £75 or less.</strong>
+      </div>
+    </div>
+
+    <div class="section" id="browsers">
+      <div class="section-header">
+        <h3>Browsers</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>Items for the browsers may only be lodged by artists who are submitting artworks for consideration by the selection panel. These are restricted to works on paper or thin card and should be well presented — mounted and cellophane wrapped. Please label with the artist's name, title and price on the back of each item.</p>
+      <p><strong>Please list all browser items on a separate piece of paper</strong>, together with prices and your name, and bring this with you when you bring work to the gallery. Hand this in at the same time as your main pieces. Browsers will not be selected or catalogued. Normal commission is charged on browser sales.</p>
+    </div>
+
+    <div class="section" id="framing">
+      <div class="section-header">
+        <h3>Framing</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>Pictures will only be accepted for selection if they are properly and securely framed, with a cord tightly stretched across the back using D-rings. <strong>Clip frames are not acceptable.</strong></p>
+      <p>Paintings without frames (stretched canvases without nails or staples showing and the painting continued at the sides) may be accepted if the selection committee agrees they meet the required standard.</p>
+      <p>Conventional picture glass should be used for all glazed work. <strong>Perspex or plastic alternatives are not accepted.</strong></p>
+    </div>
+
+    <div class="section" id="prints">
+      <div class="section-header">
+        <h3>Prints</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>Etchings, lino prints, screen prints and collagraphs are accepted as limited editions, carrying a description of the print process used.</p>
+      <p><strong>Machine-produced copies, such as giclee prints, will not be hung</strong> but may be placed in the browsers.</p>
+    </div>
+
+    <div class="section" id="labelling">
+      <div class="section-header">
+        <h3>Labelling</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>Each entry must have <strong>TWO</strong> labels.</p>
+      <div class="highlight-box">
+        <strong>Label 1</strong> — Stick to the back of the picture. Must state: title, medium, price, artist's name, address and telephone number.<br><br>
+        <strong>Label 2</strong> — Used by the hanging team. Should be not less than 2" × 3" and show the title and artist's name printed clearly. Attach to the hanging wire on string or wool so it shows below the picture when hung.
+      </div>
+    </div>
+
+    <div class="section" id="sculpture-labels">
+      <div class="section-header">
+        <h3>Sculpture Labels</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>Please label sculptures underneath and tie on an easily removable label.</p>
+    </div>
+
+    <div class="section" id="copyright">
+      <div class="section-header">
+        <h3>Certification, Copyright &amp; Photography</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>It is an explicit condition of WVAS exhibition entry and participation that each submission is the artist's own original unaided work and not directly copied, in whole or in part, from any other artist, image maker or photographer. Artists must also certify that the works have not been exhibited previously at a WVAS exhibition.</p>
+      <p>The copyright of all work will be retained by the artist, but unless the artist indicates in writing otherwise, exhibited works may be photographed without fee for use by the Society or Press in connection with the exhibition.</p>
+    </div>
+
+    <div class="section" id="sales">
+      <div class="section-header">
+        <h3>Sales</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <div class="highlight-box">
+        Commission of <strong>20%</strong> will be charged on all sales (whether arranged between artist and buyer or through the steward in charge). An additional <strong>1.69%</strong> will be levied for credit card purchases.
+      </div>
+      <p>Paintings may not be collected until the end of the exhibition. Any arrangement for delivery must be made between the artist and purchaser.</p>
+    </div>
+
+    <div class="section" id="loss">
+      <div class="section-header">
+        <h3>Loss and Damage Liability</h3>
+        <a href="#page" class="back-top">↑ Top</a>
+      </div>
+      <p>Every possible care will be taken of works submitted, but neither the Society nor the Stamford Arts Centre Management will hold itself responsible for any loss or damage.</p>
+      <div class="note-callout">The gallery bar may be open at times we are unaware of and therefore not stewarded. <strong>You are advised to take out your own insurance.</strong></div>
+    </div>
+
+  </main>
+</div>
+
+<footer id="site-footer">
+  Welland Valley Art Society &nbsp;·&nbsp; Autumn Exhibition 2026 &nbsp;·&nbsp;
+  Questions? Email <a href="mailto:wvas_exhibition@yahoo.com">wvas_exhibition@yahoo.com</a>
+</footer>
+
+</body>
+</html>
