@@ -108,12 +108,12 @@
 
 <div id="dates-bar">
   <div class="inner">
-    <div class="date-item"><span class="date-label">Entry Opens</span><span class="date-value">Sun 23 Aug</span></div>
-    <div class="date-item"><span class="date-label">Entry Closes</span><span class="date-value">Thur 24 Sep</span></div>
-    <div class="date-item"><span class="date-label">Hand-In</span><span class="date-value">Mon 28 Sep · 9:30–10:30am</span></div>
-    <div class="date-item"><span class="date-label">Private Preview</span><span class="date-value">Tue 29 Sep</span></div>
-    <div class="date-item"><span class="date-label">Exhibition Dates</span><span class="date-value">29 Sep – 17 Oct</span></div>
-    <div class="date-item"><span class="date-label">Collect Unsold Work</span><span class="date-value">Mon 19 Oct · 9am–12noon</span></div>
+    <div class="date-item"><span class="date-label">Entry Opens</span><span class="date-value" data-cfg="entryOpens">TBC</span></div>
+    <div class="date-item"><span class="date-label">Entry Closes</span><span class="date-value" data-cfg="entryCloses">TBC</span></div>
+    <div class="date-item"><span class="date-label">Hand-In</span><span class="date-value" data-cfg="handIn">TBC</span></div>
+    <div class="date-item"><span class="date-label">Private Preview</span><span class="date-value" data-cfg="privateView">TBC</span></div>
+    <div class="date-item"><span class="date-label">Exhibition Dates</span><span class="date-value" data-cfg="exhibitionDates">TBC</span></div>
+    <div class="date-item"><span class="date-label">Collect Unsold Work</span><span class="date-value" data-cfg="collection">TBC</span></div>
   </div>
 </div>
 
@@ -147,8 +147,8 @@
   <main id="content">
 
     <div class="intro-block">
-      <h2>Autumn Exhibition 2026</h2>
-      <div class="venue">29th September – 17th October &nbsp;·&nbsp; Stamford Arts Centre, St Mary's Street, Stamford</div>
+      <h2 data-cfg="title">WVAS Exhibition</h2>
+      <div class="venue"><span data-cfg="exhibitionDates">Dates to be confirmed</span> &nbsp;·&nbsp; Stamford Arts Centre, St Mary's Street, Stamford</div>
       <div class="please-note">
         <strong>Please note:</strong> Exhibitions are put on by committee and member volunteers. Any help you can offer on Hand-In day, Collection day or at the Private Preview is greatly appreciated. If you can help, please show up on the day.
       </div>
@@ -163,12 +163,13 @@
       </div>
       <p>A link to the online entry form will be sent to you via email.</p>
       <div class="highlight-box">
-        <strong>Form goes live:</strong> Sunday 23rd August &nbsp;·&nbsp; <strong>Closes:</strong> Friday 18th September<br>
+        <strong>Form goes live:</strong> <span data-cfg="entryOpens">to be confirmed</span> &nbsp;·&nbsp; <strong>Closes:</strong> <span data-cfg="entryCloses">to be confirmed</span> (midnight)<br>
         Ensure you click <strong>SUBMIT</strong> at the very bottom of the form.
       </div>
+      <p><strong>Please keep each title to about 40 characters</strong> (including spaces). The printed labels fit about 40 characters on two lines, and longer titles have to be shrunk to fit.</p>
       <p>After submitting you will see a summary screen that you can print or save with your entry details. This confirms that your entry has been received.</p>
       <p>If you do not see a summary screen, please contact the Membership Secretary for assistance.</p>
-      <p>If you change your submission after entering, you <strong>MUST</strong> notify the WVAS Membership Secretary at <a href="mailto:WVASMembersec@gmail.com">WVASMembersec@gmail.com</a> before 25th September.</p>
+      <p>If you change your submission after entering, you <strong>MUST</strong> notify the WVAS Membership Secretary at <a href="mailto:WVASMembersec@gmail.com">WVASMembersec@gmail.com</a> as soon as possible, and no later than the day before hand-in.</p>
       <p>Changing submissions on Hand-In Day creates extra work and is unfair on the hanging committee.</p>
     </div>
 
@@ -185,7 +186,7 @@
         <h3>Deliver Your Work</h3>
         <a href="#page" class="back-top">↑ Top</a>
       </div>
-      <p>Hand-In is on <strong>Monday 28th September, 9:30am – 10:30am</strong> at Stamford Arts Centre, St Mary's Street, Stamford.</p>
+      <p>Hand-In is on <strong><span data-cfg="handIn">to be confirmed</span></strong> at Stamford Arts Centre, St Mary's Street, Stamford.</p>
       <p>Please ensure your First Choice is checked against the information at check-in. If your work has been used in marketing, it will be designated as your First Choice.</p>
       <p>Provide a list of all browser items — showing your name, titles and prices — on a separate piece of paper.</p>
       <p>When handing in your work, please ensure we have your name and phone/email so we can contact you if you have unselected pieces.</p>
@@ -196,7 +197,7 @@
         <h3>Collect Unselected Work</h3>
         <a href="#page" class="back-top">↑ Top</a>
       </div>
-      <p>It is essential for artists to collect non-selected work between <strong>1pm and 3pm on Monday 28th September</strong>. If you cannot collect it yourself, please arrange for someone else to do so.</p>
+      <p>It is essential for artists to collect non-selected work between <strong>1pm and 3pm on hand-in day</strong>. If you cannot collect it yourself, please arrange for someone else to do so.</p>
       <div class="note-callout">Damage to any uncollected artwork is the responsibility of the artist — we are unable to store works in the Arts Centre. Please ensure we have your name and phone/email so we can contact you.</div>
     </div>
 
@@ -205,7 +206,7 @@
         <h3>Collect Unsold Work at the End of the Exhibition</h3>
         <a href="#page" class="back-top">↑ Top</a>
       </div>
-      <p>Exhibitors <strong>MUST</strong> collect unsold work between <strong>9am and 12 noon on Monday 19th October</strong>. Arriving before or after these times creates problems for the WVAS volunteers closing the exhibition.</p>
+      <p>Exhibitors <strong>MUST</strong> collect unsold work on <strong><span data-cfg="collection">to be confirmed</span></strong>. Arriving before or after the collection times creates problems for the WVAS volunteers closing the exhibition.</p>
       <p>Do not remove any work without first checking it out with a WVAS volunteer at the stewarding desk.</p>
     </div>
 
@@ -219,7 +220,7 @@
       </div>
       <a href="https://wvas-ex-rota.netlify.app/overview" target="_blank" class="cta-btn gold">Book Your Stewarding Slots →</a>
       <div class="highlight-box" style="margin-top:4px">
-        <strong>Rota goes live:</strong> Sunday 23rd August
+        <strong>Rota opens:</strong> when entries open (<span data-cfg="entryOpens">to be confirmed</span>)
       </div>
       <p><strong>Stewarding is mandatory</strong> for all members as a condition of entering work in the exhibition.</p>
       <p>Every exhibitor is required to steward for a minimum of <strong>3 separate time slot sessions</strong>. We need at least two people per session to cover the entire exhibition. If a friend or partner can help, even better — and if you can do more than three duties, please do offer!</p>
@@ -299,6 +300,7 @@
         <a href="#page" class="back-top">↑ Top</a>
       </div>
       <p>Each entry must have <strong>TWO</strong> labels.</p>
+      <p>The exhibition labels beside each work are printed from your entry form, and fit a title of about 40 characters on two lines, so please keep titles short.</p>
       <div class="highlight-box">
         <strong>Label 1</strong> — Stick to the back of the picture. Must state: title, medium, price, artist's name, address and telephone number.<br><br>
         <strong>Label 2</strong> — Used by the hanging team. Should be not less than 2" × 3" and show the title and artist's name printed clearly. Attach to the hanging wire on string or wool so it shows below the picture when hung.
@@ -346,9 +348,23 @@
 </div>
 
 <footer id="site-footer">
-  Welland Valley Art Society &nbsp;·&nbsp; Autumn Exhibition 2026 &nbsp;·&nbsp;
+  Welland Valley Art Society &nbsp;·&nbsp; <span data-cfg="title">Exhibition</span> &nbsp;·&nbsp;
   Questions? Email <a href="mailto:wvas_exhibition@yahoo.com">wvas_exhibition@yahoo.com</a>
 </footer>
 
+<script>
+// Dates and the exhibition title come from the entry form's settings page (/admin/settings/),
+// the same place the entry form and Exhibition Home read them, so all three always agree.
+fetch('https://wvas-ex-entry.netlify.app/.netlify/functions/config')
+  .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+  .then((c) => {
+    c.title = (c.mainTitle || '').replace(/\s*[—–-]\s*Entry Form\s*$/i, '').trim();
+    document.querySelectorAll('[data-cfg]').forEach((n) => {
+      const v = c[n.dataset.cfg];
+      if (v) n.textContent = v; // text only, never HTML
+    });
+  })
+  .catch(() => {}); // settings unavailable: the "to be confirmed" wording stays
+</script>
 </body>
 </html>
