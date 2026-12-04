@@ -19,6 +19,8 @@
       --text-light:  #8a7a6a;
       --rule:        #d8d0c4;
     }
+    /* Seasonal accent, matching the entry form and profiles: a Spring exhibition switches gold to blossom pink */
+    body.spring { --gold: #d98ca0; --gold-hover: #c97790; }
     html { scroll-behavior: smooth; }
     body { background: var(--cream); font-family: 'Source Sans 3', sans-serif; color: var(--text); font-size: 16px; line-height: 1.7; }
 
@@ -371,6 +373,7 @@
 fetch('https://wvas-ex-entry.netlify.app/.netlify/functions/config')
   .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
   .then((c) => {
+    document.body.classList.toggle('spring', /spring/i.test(c.mainTitle || ''));
     c.title = (c.mainTitle || '').replace(/\s*[—–-]\s*Entry Form\s*$/i, '').trim();
     document.querySelectorAll('[data-cfg]').forEach((n) => {
       const v = c[n.dataset.cfg];
