@@ -21,3 +21,7 @@ one up-to-date copy of the guidelines.
 
 Netlify site settings: no build command, publish directory `public`
 (both already set in `netlify.toml`).
+
+The repository is public on purpose: Netlify's free plan only builds private
+repos from the owner's own GitHub account, and this page holds nothing private
+(it is the same text as the live site).
